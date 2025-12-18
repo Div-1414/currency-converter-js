@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Currency converter🤑</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.css" integrity="sha512-5A8nwdMOWrSz20fDsjczgUidUBR8liPYU+WymTZP1lmY9G6Oc7HlZv156XqnsgNUzTyMefFTcsFH/tnJE/+xBg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+     <h1>Currency Converter</h1>
+    <div class="main-area">
+          
+        <div class="box">
+            <div class="content-area">
+                <p>Enter Amount : <input id="entered-amount" value="1"></p>
+                <div class="select-area">
+                    <div class="from">
+                        <img id="from-img" src="https://flagsapi.com/US/flat/64.png" alt="country flag">
+                        From
+                        <select id="select-from">
+                          
+                        </select>
+
+                    </div>
+                    
+                    <div class="to">
+                        <img id="to-img" src="https://flagsapi.com/IN/flat/64.png" alt="">
+                        TO
+                        <select id="select-to">
+                            
+                        </select>
+
+                    </div>
+                    
+                </div>
+                <div class="converted hidden ">
+                    converted amount is 90.76
+                </div>
+                <button id="buttn">Convert</button>
+            </div>
+
+        </div>
+    </div>
+    <script src="codee.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
